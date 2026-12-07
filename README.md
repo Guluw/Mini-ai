@@ -1,0 +1,2 @@
+# Mini-ai
+Yapay zeka
